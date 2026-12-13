@@ -1,0 +1,12 @@
+# 원자료 · 가공자료 · 앱 자료는 크기가 커서 저장소에 넣지 않는다(README 참고)
+원자료/
+가공자료/
+data/
+데이터/
+__pycache__/
+*.pyc
+node_modules/
+# 인증키는 저장소 밖(~/.config)에 둔다
+*.key
+*_key.txt
+.env
